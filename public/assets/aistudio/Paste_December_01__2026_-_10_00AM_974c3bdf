@@ -1,0 +1,1162 @@
+# PROJETO — PRONTANÁLISES MEDICINA DIAGNÓSTICA
+
+## 1. Objetivo principal
+
+Atue como uma equipe sênior de desenvolvimento full-stack, arquitetura de software, UX/UI Design, segurança da informação, SEO e proteção de dados na área da saúde.
+
+Desenvolva um site institucional completo, moderno, profissional, responsivo e funcional para a Prontanálises Medicina Diagnóstica, integrado a um sistema administrativo de gerenciamento de conteúdo e a um portal seguro de atendimento ao paciente.
+
+Utilize como referência principal o site atual da empresa:
+
+https://mintcream-gaur-564516.hostingersite.com/
+
+Acesse e analise todas as páginas, imagens, logotipos, cores, fontes, elementos gráficos, serviços, artigos, informações institucionais, convênios, botões e links existentes.
+
+Reproduza com alta fidelidade a identidade visual do site original, mantendo a organização das seções e aprimorando a experiência do usuário, o desempenho e a segurança.
+
+Não desenvolva apenas um protótipo. Desenvolva uma aplicação full-stack com banco de dados persistente, autenticação real, armazenamento de arquivos, integrações e funcionalidades operacionais.
+
+Todo o sistema deverá estar em português do Brasil.
+
+## 2. Dados oficiais da empresa
+
+Utilize os seguintes dados para preencher o site:
+
+- Nome comercial: Prontanálises – Medicina Diagnóstica.
+- Segmento: Laboratório de análises clínicas e consultas médicas.
+- Endereço: Av. Capitão Silvio, 61 B – Centro.
+- Cidade: São Miguel do Guaporé.
+- Estado: Rondônia.
+- CEP: 76932-000.
+- País: Brasil.
+- Telefone: (69) 3642-2029.
+- E-mail: prontanalises@gmail.com.
+- Horário de atendimento informado no site atual: segunda-feira a sábado, das 06h30 às 17h00.
+- Idioma: Português do Brasil.
+- Fuso horário: America/Porto_Velho.
+- Portal de resultados existente: identificar e preservar o endereço exato do botão de resultados do site original, vinculado ao domínio www.laboratorioprontanalises.com.br.
+
+Utilize o logotipo original da empresa.
+
+Importe os links oficiais das redes sociais, WhatsApp, localização e demais canais disponíveis no site de referência.
+
+Não invente CNPJ, registros profissionais, médicos, convênios, números de atendimentos, certificações, avaliações ou especialidades não confirmadas.
+
+Informações não encontradas deverão ficar disponíveis para preenchimento no painel administrativo, sem exibir textos fictícios no site público.
+
+## 3. Identidade visual e design
+
+Reproduza o estilo visual do site de referência, inspirado no layout médico Micare, preservando a identidade própria da Prontanálises.
+
+Características obrigatórias:
+
+- Design médico premium.
+- Identidade visual baseada no logotipo original.
+- Paleta de cores extraída do site existente.
+- Fundos claros e aparência profissional.
+- Tipografia moderna e legível.
+- Fotografias institucionais de alta qualidade.
+- Ícones relacionados à medicina e à saúde.
+- Cards organizados e elegantes.
+- Animações suaves durante a navegação.
+- Cabeçalho fixo inteligente.
+- Menu responsivo para dispositivos móveis.
+- Botões de ação destacados.
+- Espaçamento equilibrado.
+- Layout adaptável a computadores, tablets e celulares.
+- Acessibilidade seguindo as diretrizes WCAG 2.2 AA.
+- Carregamento rápido.
+- Imagens otimizadas em WebP ou AVIF.
+
+Não utilizar aparência genérica de template produzido por inteligência artificial. O resultado deve transmitir credibilidade, organização, cuidado, tecnologia e profissionalismo.
+
+## 4. Cabeçalho e menu principal
+
+Crie uma barra superior contendo:
+
+- Telefone da clínica.
+- E-mail institucional.
+- Horário de funcionamento.
+- Redes sociais oficiais.
+- Botão de resultados de exames.
+
+Abaixo, desenvolva um cabeçalho com o logotipo da Prontanálises e o seguinte menu:
+
+- Início.
+- Sobre nós.
+- Exames laboratoriais.
+- Consultas médicas.
+- Corpo clínico.
+- Convênios.
+- Blog e notícias.
+- Contato.
+- Área do paciente.
+
+Inclua dois botões principais:
+
+- Agendar atendimento.
+- Resultado do meu exame.
+
+Crie um menu mobile funcional, com navegação intuitiva.
+
+## 5. Página inicial
+
+### Banner principal
+
+Utilize imagens originais da empresa, quando disponíveis, ou imagens médicas devidamente licenciadas.
+
+Apresente a seguinte comunicação:
+
+**Diagnósticos rápidos e confiáveis**
+
+Exames com segurança, rapidez e acompanhamento profissional.
+
+Na Prontanálises Medicina Diagnóstica, trabalhamos para oferecer um atendimento humanizado, com qualidade e cuidado em todas as etapas.
+
+Botões:
+
+- Agendar exame.
+- Ver resultados.
+
+O banner deverá ser totalmente editável pelo administrador.
+
+### Cards de serviços
+
+Crie três cards principais:
+
+**01 — Consultas médicas**
+
+Atendimento médico voltado à avaliação, orientação e acompanhamento da saúde.
+
+Botão: Conhecer consultas.
+
+**02 — Exames laboratoriais**
+
+Exames destinados à prevenção, investigação diagnóstica e acompanhamento da saúde.
+
+Botão: Conhecer exames.
+
+**03 — Resultados de exames**
+
+Consulte seus resultados por meio de um ambiente digital seguro e de acesso individual.
+
+Botão: Acessar resultados.
+
+### Sobre nós
+
+Título:
+
+**Cuidando da sua saúde com tecnologia, precisão e atendimento humanizado.**
+
+Texto:
+
+A Prontanálises Medicina Diagnóstica atua na realização de exames laboratoriais e consultas médicas, oferecendo serviços voltados à prevenção, ao diagnóstico e ao acompanhamento da saúde.
+
+Nosso compromisso é proporcionar uma experiência de atendimento acolhedora, com responsabilidade, qualidade e respeito aos nossos pacientes.
+
+Valorizamos o cuidado individualizado, a segurança das informações e o aprimoramento contínuo dos nossos serviços.
+
+Destaques:
+
+- Atendimento humanizado.
+- Tecnologia laboratorial.
+- Cuidado profissional.
+- Segurança das informações.
+- Compromisso com a qualidade.
+
+Botão: Conheça nossa história.
+
+### Nossos serviços
+
+Título:
+
+**Sua saúde em boas mãos.**
+
+Apresente os serviços cadastrados por meio de cards com imagens, ícones, descrições e botões de detalhes.
+
+Inicialmente, apresente as categorias confirmadas:
+
+- Exames laboratoriais.
+- Consultas médicas.
+
+Permita que o administrador adicione ilimitadas categorias, exames, procedimentos e especialidades.
+
+### Seção de diferenciais
+
+Título:
+
+**Excelência em diagnósticos e cuidado com você.**
+
+Destaque:
+
+- Atendimento acolhedor.
+- Profissionais qualificados.
+- Facilidade de agendamento.
+- Acesso digital aos resultados.
+- Privacidade e proteção de dados.
+- Compromisso com a saúde.
+
+Inclua contadores animados de exames realizados, anos de experiência e pacientes atendidos, mas exiba-os somente quando existirem números reais cadastrados pela clínica.
+
+### Seção de agendamento
+
+Título:
+
+**Precisa realizar exames ou consultas médicas?**
+
+Texto:
+
+Entre em contato com nossa equipe e encontre as informações necessárias para agendar seu atendimento.
+
+Botões:
+
+- Agendar atendimento.
+- Falar com nossa equipe.
+
+### Blog e notícias
+
+Exiba automaticamente os artigos publicados mais recentes.
+
+Cada artigo deverá conter:
+
+- Imagem de capa.
+- Título.
+- Categoria.
+- Resumo.
+- Data de publicação.
+- Autor.
+- Botão de leitura.
+
+### Convênios
+
+Crie uma seção de convênios com logotipos cadastrados no sistema administrativo.
+
+Importe os convênios confirmados no site original.
+
+Não utilize logotipos de convênios sem confirmação de parceria.
+
+### Localização
+
+Exiba o endereço:
+
+Av. Capitão Silvio, 61 B – Centro, São Miguel do Guaporé – RO, CEP 76932-000.
+
+Inclua:
+
+- Mapa interativo.
+- Botão para traçar rota.
+- Telefone.
+- E-mail.
+- Horário de funcionamento.
+
+### Rodapé
+
+Crie um rodapé institucional completo contendo:
+
+- Logotipo.
+- Breve apresentação da empresa.
+- Links rápidos.
+- Serviços.
+- Contatos.
+- Redes sociais.
+- Política de Privacidade.
+- Política de Cookies.
+- Termos de Uso.
+- Canal de atendimento LGPD.
+- Área administrativa.
+- Resultados de exames.
+
+Copyright com ano atualizado automaticamente.
+
+## 6. Página de exames laboratoriais
+
+Crie um catálogo de exames com pesquisa e filtros.
+
+Estruture o banco de dados para permitir o cadastro de categorias como:
+
+- Hematologia.
+- Bioquímica.
+- Imunologia.
+- Hormônios.
+- Urinálise.
+- Parasitologia.
+- Microbiologia.
+- Exames preventivos.
+- Check-ups.
+- Outros exames.
+
+Essas categorias são sugestões de organização. Somente publique as categorias e exames efetivamente disponibilizados pela clínica.
+
+Cada exame deverá possuir uma página individual com:
+
+- Nome.
+- Descrição.
+- Categoria.
+- Finalidade.
+- Orientações de preparo.
+- Necessidade de jejum, quando aplicável.
+- Tipo de material coletado.
+- Prazo estimado de entrega.
+- Disponibilidade.
+- Orientações adicionais.
+- Botão de agendamento.
+
+Todas as orientações clínicas deverão ser revisadas por profissional responsável antes da publicação.
+
+Não apresentar recomendações de suspensão de medicamentos sem orientação médica.
+
+## 7. Página de consultas médicas e corpo clínico
+
+Desenvolva um catálogo de profissionais e especialidades.
+
+Cada profissional poderá possuir:
+
+- Nome completo.
+- Fotografia.
+- Especialidade.
+- CRM ou registro profissional aplicável.
+- RQE, quando exigível.
+- Formação.
+- Experiência profissional.
+- Biografia.
+- Horários disponíveis.
+- Serviços realizados.
+- Botão para agendamento.
+
+Permita o cadastro, edição, remoção, ativação e desativação de profissionais pelo painel administrativo.
+
+Não publique profissionais fictícios.
+
+## 8. Sistema de agendamento
+
+Crie um sistema funcional para solicitação de agendamentos de exames e consultas.
+
+Campos:
+
+- Nome completo.
+- Telefone.
+- E-mail.
+- Tipo de atendimento.
+- Exame ou especialidade.
+- Profissional, quando aplicável.
+- Data de preferência.
+- Horário de preferência.
+
+Solicite apenas os dados necessários para o agendamento.
+
+Não exigir CPF ou informações clínicas detalhadas no formulário público sem necessidade comprovada.
+
+Funcionalidades administrativas:
+
+- Calendário de atendimentos.
+- Visualização diária, semanal e mensal.
+- Controle de disponibilidade.
+- Bloqueio de horários.
+- Cadastro de feriados.
+- Confirmação de atendimento.
+- Reagendamento.
+- Cancelamento.
+- Controle de status.
+- Pesquisa e filtros.
+
+Status disponíveis:
+
+- Aguardando confirmação.
+- Confirmado.
+- Reagendado.
+- Cancelado.
+- Atendimento realizado.
+- Não compareceu.
+
+Evite conflitos de horários e reservas duplicadas por meio de validações no backend e transações no banco de dados.
+
+Envie notificações de confirmação por e-mail ou WhatsApp, mediante integração oficial configurada.
+
+Não encaminhe laudos ou informações clínicas sensíveis por mensagens comuns.
+
+## 9. Portal do paciente
+
+Crie uma área privada no endereço:
+
+/portal-do-paciente
+
+O portal deverá ter identidade visual integrada ao site institucional.
+
+Implemente:
+
+- Tela de login.
+- Primeiro acesso seguro.
+- Ativação de conta com validação de identidade.
+- Recuperação de senha.
+- Verificação de e-mail ou telefone.
+- Autenticação multifator.
+- Gerenciamento de sessões.
+- Encerramento de sessão.
+
+O CPF poderá ser utilizado como identificador de acesso quando necessário, mas nunca como senha ou único fator de autenticação.
+
+O painel do paciente deverá apresentar:
+
+- Saudação personalizada.
+- Meus resultados.
+- Meus exames.
+- Meus agendamentos.
+- Histórico de atendimentos registrados no portal.
+- Meus dados cadastrais.
+- Notificações.
+- Alteração de senha.
+- Configurações de segurança.
+- Solicitações relacionadas à privacidade.
+- Central de atendimento.
+- Botão de saída.
+
+Cada paciente deverá visualizar exclusivamente seus próprios dados ou os de dependentes para os quais possua autorização devidamente validada.
+
+## 10. Sistema de resultados de exames
+
+Crie uma página pública:
+
+/resultados-de-exames
+
+Título:
+
+**Resultado do meu exame**
+
+Texto:
+
+Acesse seus resultados laboratoriais em um ambiente seguro, com privacidade e proteção das suas informações.
+
+Apresente duas modalidades de funcionamento, configuráveis no painel administrativo.
+
+### Modalidade 1 — Integração com o sistema existente
+
+Identifique o endereço atualmente utilizado pela Prontanálises para entrega de resultados.
+
+Preserve o funcionamento do portal existente.
+
+Inicialmente, mantenha o botão direcionando ao endereço oficial já utilizado pela clínica.
+
+Caso o sistema laboratorial disponibilize uma API oficial, permita integrar os resultados ao portal do paciente por meio de comunicação segura entre servidores.
+
+Não realizar coleta automatizada de credenciais, raspagem de informações privadas ou tentativas de contornar a autenticação do sistema laboratorial.
+
+Não utilizar iframe para exibir o portal externo sem autorização e suporte técnico do fornecedor.
+
+### Modalidade 2 — Portal próprio de resultados
+
+Implemente um módulo privado para gerenciamento e disponibilização de laudos em PDF.
+
+O fluxo deverá ser:
+
+1. Paciente cadastrado e identidade validada.
+2. Exame registrado.
+3. Resultado recebido do sistema laboratorial ou enviado por profissional autorizado.
+4. Documento conferido.
+5. Resultado validado pelo responsável habilitado.
+6. Resultado disponibilizado ao paciente.
+7. Paciente recebe notificação genérica de disponibilidade.
+8. Paciente acessa o ambiente autenticado.
+9. Paciente visualiza ou baixa seu resultado.
+10. A operação é registrada em log de auditoria.
+
+Cada registro de exame poderá conter:
+
+- Identificador interno.
+- Identificação do paciente.
+- Número de protocolo.
+- Nome do exame.
+- Data da solicitação.
+- Data de coleta.
+- Previsão de entrega.
+- Data de liberação.
+- Responsável pela validação.
+- Status.
+- Documento PDF original.
+- Histórico de versões.
+
+Status:
+
+- Solicitado.
+- Aguardando coleta.
+- Material coletado.
+- Em análise.
+- Aguardando validação.
+- Disponível.
+- Retificado.
+- Cancelado.
+
+O sistema não deverá gerar, inventar, interpretar, alterar ou assinar automaticamente resultados laboratoriais.
+
+Preserve a integridade e a assinatura digital dos documentos originais.
+
+Armazene os resultados em um ambiente privado, criptografado e com controle individual de acesso.
+
+Não permita URLs públicas permanentes para laudos.
+
+Os links de visualização ou download deverão ser temporários, de curta duração e emitidos somente após validação de permissões.
+
+Impeça o acesso a resultados de terceiros por manipulação de URLs, identificadores ou parâmetros da API.
+
+## 11. Painel administrativo completo
+
+Crie um CMS próprio no endereço:
+
+/admin
+
+O painel deverá ser protegido por autenticação, autorização no servidor e autenticação multifator obrigatória para a equipe.
+
+Não permitir cadastro público de administradores.
+
+Desenvolva um painel moderno com menu lateral, indicadores, tabelas, gráficos e atalhos.
+
+Menu administrativo:
+
+- Dashboard.
+- Gerenciar site.
+- Páginas.
+- Banners.
+- Menus.
+- Exames.
+- Especialidades.
+- Consultas.
+- Corpo clínico.
+- Convênios.
+- Pacientes.
+- Agendamentos.
+- Resultados de exames.
+- Blog.
+- Categorias.
+- Biblioteca de mídia.
+- Mensagens recebidas.
+- Usuários e permissões.
+- Configurações de SEO.
+- Configurações gerais.
+- Integrações.
+- Privacidade e LGPD.
+- Logs de auditoria.
+- Backups.
+- Minha conta.
+- Sair.
+
+O administrador deverá conseguir modificar toda a estrutura institucional do site sem precisar editar códigos.
+
+Permita:
+
+- Alterar logotipo e favicon.
+- Alterar cores e fontes.
+- Modificar textos.
+- Cadastrar páginas.
+- Editar menus.
+- Alterar imagens.
+- Adicionar banners.
+- Reorganizar seções por arrastar e soltar.
+- Ocultar ou exibir seções.
+- Alterar horários.
+- Alterar telefones.
+- Alterar endereço.
+- Alterar redes sociais.
+- Alterar links dos botões.
+- Gerenciar exames.
+- Gerenciar médicos.
+- Gerenciar convênios.
+- Gerenciar metadados de SEO.
+- Visualizar alterações antes da publicação.
+- Restaurar versões anteriores.
+- Salvar rascunhos.
+- Agendar publicações.
+
+As páginas e componentes públicos deverão carregar o conteúdo diretamente do banco de dados.
+
+Não deixar textos institucionais permanentemente fixos no código-fonte.
+
+## 12. Dashboard administrativo
+
+Apresente indicadores reais provenientes do banco de dados:
+
+- Agendamentos do dia.
+- Agendamentos pendentes.
+- Consultas agendadas.
+- Exames registrados.
+- Resultados aguardando validação.
+- Resultados liberados.
+- Artigos publicados.
+- Mensagens recebidas.
+- Usuários ativos.
+
+Inclua gráficos e filtros por período.
+
+Respeite as permissões de cada usuário.
+
+O dashboard institucional não deverá revelar informações clínicas desnecessárias.
+
+Não utilize números aleatórios ou indicadores fictícios.
+
+## 13. Gerenciador de blog
+
+Crie uma página pública de blog:
+
+/blog
+
+Desenvolva um sistema editorial completo semelhante às funcionalidades de gerenciamento de conteúdo do WordPress.
+
+Funcionalidades:
+
+- Criar artigos.
+- Editar artigos.
+- Excluir artigos.
+- Arquivar artigos.
+- Salvar rascunhos.
+- Agendar publicações.
+- Editor de texto rico.
+- Inserção de imagens.
+- Inserção de vídeos autorizados.
+- Inserção de tabelas.
+- Categorias.
+- Tags.
+- Autor.
+- Revisor técnico.
+- Imagem destacada.
+- Slug personalizado.
+- Meta title.
+- Meta description.
+- Pré-visualização.
+- Histórico de versões.
+- Artigos relacionados.
+- Compartilhamento.
+- Pesquisa interna.
+- Controle de comentários.
+
+Os comentários deverão permanecer desativados por padrão para evitar publicação indevida de informações pessoais e de saúde.
+
+Importe os artigos existentes no site original, preservando imagens autorizadas, categorias e datas de publicação.
+
+Artigos já identificados:
+
+**Por que fazer exames de rotina pode salvar sua vida?**
+
+Categoria: Exames.
+
+Data original: 03/05/2025.
+
+**Preciso estar em jejum para fazer exame de sangue?**
+
+Categoria: Exames.
+
+Data original: 27/04/2025.
+
+**Check-up completo: quais exames você realmente precisa fazer?**
+
+Categoria: Exames.
+
+Data original: 27/04/2025.
+
+**Exames laboratoriais: entenda como funciona o processo**
+
+Categoria: Exames.
+
+Data original: 27/04/2025.
+
+Importe o conteúdo integral dos artigos diretamente do site original, quando disponível e autorizado.
+
+Caso algum conteúdo não possa ser recuperado, crie um rascunho para revisão, sem fingir que se trata do artigo original.
+
+Crie também rascunhos adicionais sobre:
+
+- Como se preparar para exames laboratoriais.
+- A importância da prevenção.
+- Quando procurar atendimento médico.
+- Como acessar resultados pela internet.
+- Cuidados antes da coleta de sangue.
+- Saúde preventiva e qualidade de vida.
+
+Os conteúdos médicos deverão passar por revisão humana antes da publicação.
+
+Inclua aviso de que os conteúdos são informativos e não substituem avaliação médica individualizada.
+
+## 14. Usuários e níveis de acesso
+
+Implemente controle de acesso baseado em funções e permissões granulares (RBAC).
+
+Crie os seguintes perfis:
+
+**Superadministrador**
+
+Gerencia configurações técnicas, usuários, permissões e integrações. Não possui acesso automático e irrestrito aos laudos clínicos.
+
+**Administrador institucional**
+
+Gerencia páginas, banners, menus, serviços, informações institucionais e configurações do site.
+
+**Editor de blog**
+
+Cria, edita e publica conteúdos conforme autorização. Não possui acesso aos dados dos pacientes ou aos resultados.
+
+**Recepcionista**
+
+Gerencia solicitações de atendimento, agendamentos e dados cadastrais necessários ao atendimento.
+
+**Operador laboratorial**
+
+Registra exames e envia documentos de acordo com suas permissões profissionais.
+
+**Responsável técnico**
+
+Confere e autoriza a disponibilização dos resultados conforme suas atribuições legais.
+
+**Paciente**
+
+Acessa exclusivamente seus próprios resultados, informações e agendamentos.
+
+**Responsável por privacidade**
+
+Gerencia solicitações de titulares, registros de tratamento e atividades relacionadas à LGPD, respeitando a necessidade de acesso.
+
+Todas as permissões deverão ser verificadas no backend.
+
+Ocultar um botão na interface não será considerado uma medida suficiente de segurança.
+
+## 15. Segurança da informação
+
+A segurança deverá ser tratada como requisito obrigatório da arquitetura, e não como recurso opcional.
+
+Adote práticas baseadas no OWASP e implemente:
+
+### Autenticação
+
+- Autenticação multifator para funcionários.
+- Senhas protegidas com Argon2id ou mecanismo seguro equivalente.
+- Proibição de senhas em texto puro.
+- Política de senhas seguras.
+- Limitação de tentativas de login.
+- Proteção contra ataques de força bruta.
+- Recuperação de senha por tokens temporários.
+- Revogação de sessões.
+- Expiração de sessões por inatividade.
+- Cookies Secure, HttpOnly e SameSite, quando aplicável.
+- Autenticação adicional para operações críticas.
+
+### Segurança da aplicação
+
+- Proteção contra SQL Injection.
+- Proteção contra XSS.
+- Proteção contra CSRF.
+- Proteção contra IDOR e BOLA.
+- Proteção contra SSRF.
+- Validação de dados no servidor.
+- Rate limiting.
+- Controle seguro de CORS.
+- Content Security Policy.
+- HSTS.
+- Cabeçalhos HTTP de segurança.
+- Consultas parametrizadas ao banco.
+- Tratamento seguro de erros.
+- Gestão de dependências e vulnerabilidades.
+- Proteção contra upload de arquivos maliciosos.
+- Verificação real de tipos de arquivos.
+- Limitação de tamanho de uploads.
+- Análise de arquivos em ambiente isolado antes da liberação.
+
+### Segurança da infraestrutura
+
+- HTTPS obrigatório.
+- Certificados TLS válidos.
+- Criptografia em trânsito.
+- Criptografia em repouso.
+- Gestão segura de chaves criptográficas.
+- Firewall.
+- WAF, quando disponível.
+- Proteção contra ataques de negação de serviço.
+- Monitoramento de eventos suspeitos.
+- Alertas de segurança.
+- Separação entre desenvolvimento, homologação e produção.
+- Credenciais armazenadas em variáveis de ambiente ou gerenciador de segredos.
+- Princípio do menor privilégio.
+
+Nunca incluir chaves secretas, senhas, tokens administrativos ou credenciais de banco no código enviado ao navegador.
+
+Não utilizar senhas administrativas padrão.
+
+Não armazenar dados clínicos sensíveis no localStorage do navegador.
+
+## 16. Proteção de dados e LGPD
+
+Estruture o sistema para apoiar o cumprimento da Lei Geral de Proteção de Dados Pessoais, Lei nº 13.709/2018.
+
+Considere todos os dados referentes à saúde como dados pessoais sensíveis.
+
+Implemente:
+
+- Política de Privacidade.
+- Termos de Uso.
+- Política de Cookies.
+- Avisos de privacidade específicos nos formulários.
+- Registro das finalidades de tratamento.
+- Registro das bases legais aplicáveis.
+- Minimização da coleta de dados.
+- Controle de compartilhamento.
+- Registro de consentimentos quando essa for a base legal adequada.
+- Revogação de consentimentos aplicáveis.
+- Gerenciamento dos direitos dos titulares.
+- Canal de atendimento de privacidade.
+- Solicitação de acesso aos dados.
+- Solicitação de correção.
+- Solicitação de exclusão quando legalmente aplicável.
+- Solicitação de informações sobre tratamento.
+- Política de retenção de dados.
+- Processo de descarte seguro.
+- Controle de fornecedores operadores de dados.
+- Registro de incidentes de segurança.
+- Processo de resposta a incidentes.
+
+Não exigir consentimento genérico para todos os tratamentos de saúde. Identifique a base legal adequada para cada finalidade, especialmente aquelas previstas no artigo 11 da LGPD.
+
+Não excluir automaticamente documentos cuja guarda seja exigida pela legislação ou pelas normas profissionais aplicáveis.
+
+Crie um banner de cookies com:
+
+- Aceitar cookies opcionais.
+- Recusar cookies opcionais.
+- Personalizar preferências.
+
+Cookies opcionais deverão permanecer desativados até autorização quando necessária.
+
+Não instalar pixels publicitários, ferramentas de gravação de sessões, rastreadores ou sistemas de publicidade nas áreas autenticadas de pacientes e resultados.
+
+Não transmitir informações clínicas a ferramentas de marketing ou analytics.
+
+A conformidade final deverá ser validada pelo responsável jurídico, de privacidade e técnico da clínica.
+
+## 17. Logs de auditoria
+
+Registre operações administrativas e clínicas relevantes.
+
+Cada registro poderá conter:
+
+- Identificador do usuário.
+- Tipo de operação.
+- Data e horário.
+- Recurso acessado.
+- Resultado da operação.
+- Identificação técnica necessária para investigação.
+
+Registre especialmente:
+
+- Logins.
+- Tentativas de acesso indevido.
+- Alterações de permissões.
+- Cadastro de pacientes.
+- Upload de resultados.
+- Validação de resultados.
+- Liberação de resultados.
+- Visualização de laudos.
+- Downloads.
+- Retificações.
+- Alterações administrativas.
+- Exportações autorizadas.
+
+Não incluir senhas, tokens, documentos integrais ou conteúdo clínico desnecessário nos logs.
+
+Proteja os registros contra alteração e exclusão indevida.
+
+Defina retenção proporcional às necessidades legais e de segurança.
+
+## 18. Banco de dados
+
+Utilize preferencialmente PostgreSQL ou banco relacional equivalente.
+
+Crie tabelas estruturadas para:
+
+- users
+- profiles
+- roles
+- permissions
+- user_roles
+- patients
+- authorized_dependents
+- doctors
+- specialties
+- services
+- exam_categories
+- exam_catalog
+- exam_orders
+- exam_results
+- result_documents
+- result_versions
+- appointments
+- appointment_status_history
+- availability
+- insurance_providers
+- blog_posts
+- blog_categories
+- blog_tags
+- media
+- pages
+- page_sections
+- banners
+- menus
+- site_settings
+- contact_messages
+- notifications
+- privacy_requests
+- consent_records
+- audit_logs
+- integrations
+- security_events
+
+Utilize relacionamentos, chaves estrangeiras, índices, transações e validações.
+
+Utilize UUIDs quando apropriado.
+
+Implemente isolamento dos dados de pacientes e políticas de acesso por registro, como Row Level Security, quando suportado.
+
+Todas as políticas deverão adotar bloqueio por padrão e permitir somente acessos expressamente autorizados.
+
+Nunca disponibilize acesso anônimo às tabelas de pacientes ou exames.
+
+Separe arquivos públicos de marketing e documentos clínicos privados.
+
+## 19. Arquitetura tecnológica
+
+Utilize uma arquitetura moderna, sustentável e documentada.
+
+Stack preferencial, caso suportada pela plataforma:
+
+- Frontend: Next.js ou React com TypeScript.
+- Estilização: Tailwind CSS.
+- Componentes: shadcn/ui ou biblioteca equivalente.
+- Backend: API segura executada no servidor.
+- Banco de dados: PostgreSQL.
+- Autenticação: Supabase Auth ou provedor equivalente devidamente configurado.
+- Armazenamento: Object Storage privado para documentos clínicos.
+- Editor do blog: TipTap ou equivalente.
+- Validação: Zod ou equivalente.
+- Controle de versões: Git.
+- Hospedagem: ambiente compatível com os requisitos técnicos e de proteção de dados.
+
+Caso utilize Supabase:
+
+- Habilite RLS em todas as tabelas expostas.
+- Implemente políticas de acesso individualizadas.
+- Utilize buckets privados para resultados.
+- Emita URLs assinadas temporárias.
+- Nunca exponha a service role key no frontend.
+- Utilize funções executadas no servidor para operações privilegiadas.
+- Verifique contratos, localização de dados, subprocessadores e mecanismos legais para eventuais transferências internacionais.
+
+Não substitua o backend real por dados estáticos ou simulações.
+
+## 20. Backups e recuperação
+
+Implemente:
+
+- Backups automáticos diários.
+- Criptografia dos backups.
+- Armazenamento seguro e separado.
+- Controle de versões.
+- Política de retenção.
+- Testes periódicos de restauração.
+- Plano de recuperação de desastres.
+- Monitoramento de falhas.
+- Alertas para administradores autorizados.
+
+Defina objetivos de recuperação conforme a necessidade operacional da clínica.
+
+Proteja os backups com o mesmo rigor aplicado aos dados originais.
+
+## 21. SEO e presença digital
+
+Otimize o site para buscas locais relacionadas a São Miguel do Guaporé e região.
+
+Palavras-chave prioritárias:
+
+- Laboratório em São Miguel do Guaporé.
+- Exames laboratoriais em São Miguel do Guaporé.
+- Prontanálises Medicina Diagnóstica.
+- Consultas médicas em São Miguel do Guaporé.
+- Laboratório de análises clínicas em Rondônia.
+- Resultado de exames Prontanálises.
+
+Título principal sugerido:
+
+Prontanálises Medicina Diagnóstica | Exames e Consultas em São Miguel do Guaporé – RO
+
+Meta description sugerida:
+
+A Prontanálises Medicina Diagnóstica oferece exames laboratoriais e consultas médicas em São Miguel do Guaporé, Rondônia. Agende seu atendimento e acesse seus resultados com segurança.
+
+Implemente:
+
+- URLs amigáveis.
+- Sitemap XML.
+- Robots.txt.
+- Canonical URLs.
+- Open Graph.
+- Dados estruturados Schema.org.
+- SEO individual por página.
+- SEO individual por artigo.
+- Otimização de imagens.
+- Core Web Vitals.
+- Redirecionamentos 301 durante a migração.
+- Integração configurável com Google Search Console.
+- SEO local.
+- Página de erro 404 personalizada.
+
+Utilize dados estruturados MedicalClinic, MedicalOrganization ou DiagnosticLab, conforme a natureza efetiva da empresa.
+
+As páginas administrativas, áreas de pacientes e resultados não deverão ser indexadas.
+
+A não indexação não substitui autenticação ou controle de acesso.
+
+## 22. Integrações
+
+Prepare integrações configuráveis para:
+
+- Portal laboratorial existente.
+- API oficial do sistema laboratorial.
+- WhatsApp Business.
+- Serviço de envio de e-mails.
+- Google Maps.
+- Google Search Console.
+- Sistemas de gestão clínica, quando disponíveis.
+- Serviços de monitoramento de segurança.
+
+As integrações deverão possuir configuração administrativa e documentação.
+
+Não utilizar credenciais fictícias em produção.
+
+Quando uma integração depender de credenciais ou autorização externa, manter o recurso desativado ou utilizar um fluxo alternativo seguro até sua configuração.
+
+## 23. Experiência mobile
+
+Priorize a utilização pelo celular.
+
+Inclua uma barra de navegação mobile com atalhos para:
+
+- Início.
+- Agendar.
+- Resultados.
+- Contato.
+
+Crie um botão flutuante de WhatsApp configurável com o número oficial confirmado pela clínica.
+
+Permita acesso rápido aos exames, consultas e resultados.
+
+Se implementar uma PWA, não armazenar páginas privadas, laudos ou informações clínicas no cache offline.
+
+## 24. Migração do site original
+
+Realize a migração de todos os conteúdos públicos e autorizados disponíveis no site de referência.
+
+Preserve:
+
+- Logotipo.
+- Identidade visual.
+- Fotografias institucionais.
+- Banners.
+- Textos.
+- Serviços.
+- Artigos.
+- Datas de publicação.
+- Categorias.
+- Convênios confirmados.
+- Links oficiais.
+- Informações de contato.
+- Endereço.
+- SEO existente.
+
+Remova:
+
+- Textos demonstrativos em inglês.
+- Lorem ipsum.
+- E-mails fictícios.
+- Telefones fictícios.
+- Informações genéricas do template.
+- Links quebrados.
+- Profissionais fictícios.
+- Contadores sem informações reais.
+- Elementos desnecessários.
+
+Faça a migração sem interromper o acesso ao portal de resultados utilizado atualmente.
+
+Não copie bases privadas de pacientes sem autorização formal e procedimento seguro de migração.
+
+## 25. Testes e critérios de aceitação
+
+Antes de considerar o projeto concluído, execute testes funcionais, de segurança, responsividade e integração.
+
+Verifique:
+
+- Todos os botões funcionam.
+- Todos os formulários funcionam.
+- O banco de dados é persistente.
+- O login administrativo funciona.
+- O login do paciente funciona.
+- A recuperação de senha funciona.
+- As permissões funcionam.
+- Um paciente não consegue acessar resultados de outro.
+- Um editor de blog não consegue acessar dados clínicos.
+- Documentos privados não possuem acesso público.
+- Links temporários expiram corretamente.
+- Usuários desativados perdem acesso.
+- O gerenciamento de páginas funciona.
+- O gerenciamento de blog funciona.
+- O upload de imagens funciona.
+- O upload privado de laudos funciona.
+- A validação e liberação de resultados funcionam.
+- Os logs de auditoria funcionam.
+- O sistema impede reservas duplicadas.
+- Os backups podem ser restaurados.
+- O site funciona em celulares e computadores.
+- Não existem dados sensíveis expostos no navegador.
+- Não existem chaves secretas no frontend.
+- Não existem erros críticos no console.
+- Não existem links quebrados.
+- Os cookies opcionais respeitam as preferências do usuário.
+
+Realize testes de autorização diretamente nas APIs, e não somente pela interface.
+
+Use dados sintéticos nos ambientes de desenvolvimento e homologação.
+
+Não utilize informações reais de pacientes para testes.
+
+## 26. Entrega final
+
+Entregue:
+
+- Site institucional completo.
+- Painel administrativo funcional.
+- CMS completo.
+- Gerenciador de blog.
+- Catálogo de exames.
+- Cadastro de profissionais.
+- Gestão de convênios.
+- Sistema de agendamento.
+- Portal do paciente.
+- Módulo seguro de resultados.
+- Banco de dados.
+- Autenticação.
+- Controle de permissões.
+- Armazenamento protegido.
+- Logs de auditoria.
+- Políticas de privacidade.
+- Configurações de SEO.
+- Documentação técnica.
+- Manual administrativo.
+- Instruções de instalação.
+- Migrações de banco de dados.
+- Arquivo .env.example sem segredos.
+- Procedimento seguro de criação do primeiro administrador.
+- Instruções de publicação.
+- Instruções de backup e restauração.
+- Relatório dos testes realizados.
+- Lista de integrações e configurações pendentes.
+
+O site institucional deverá sair preenchido com todos os dados reais recuperados da Prontanálises.
+
+Não utilizar textos de preenchimento, interfaces meramente ilustrativas, botões sem função ou telas que simulam operações inexistentes.
+
+Implemente o projeto por módulos, garantindo a integração entre todos eles.
+
+Mantenha o módulo próprio de resultados clínicos desativado para utilização real até que a infraestrutura, as permissões, os testes de segurança, os processos técnicos e os requisitos de privacidade tenham sido formalmente validados.
+
+O objetivo final é entregar uma plataforma digital profissional, escalável, segura e de fácil gerenciamento para a Prontanálises Medicina Diagnóstica.

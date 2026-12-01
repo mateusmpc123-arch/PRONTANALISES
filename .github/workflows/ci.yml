@@ -1,0 +1,58 @@
+name: CI — Prontanálises Medicina Diagnóstica
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Build, Lint, Auditoria de Segurança e Testes E2E
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Verificar integridade de segredos versionados
+        run: |
+          if find . -maxdepth 3 \( -name ".env" -o -name "*.enc" -o -name "*.pem" -o -name "*.key" -o -name "prontanalises.secrets.json" \) | grep -q .; then
+            echo "ERRO: Arquivo sensível encontrado no repositório Git."
+            exit 1
+          fi
+
+      - name: Instalar dependências (npm ci)
+        run: npm ci
+
+      - name: Verificar tipagem TypeScript (npm run lint)
+        run: npm run lint
+
+      - name: Auditar dependências de produção (npm audit)
+        run: npm audit --omit=dev --audit-level=high
+
+      - name: Compilar frontend (Vite) e backend (dist-server)
+        run: npm run build
+
+      - name: Conferir artefatos de compilação
+        run: |
+          test -f dist/index.html
+          test -f dist-server/server.mjs
+          test -f database/database.sql
+
+      - name: Executar suíte E2E completa (instalador, segurança, LGPD, backup e CMS)
+        run: npm test

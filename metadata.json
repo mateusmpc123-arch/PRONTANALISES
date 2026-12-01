@@ -1,0 +1,6 @@
+{
+  "name": "Prontanálises – Medicina Diagnóstica",
+  "description": "Plataforma institucional, catálogo de exames e consultas, agendamento, portal do paciente e CMS clínico da Prontanálises Medicina Diagnóstica em São Miguel do Guaporé – RO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

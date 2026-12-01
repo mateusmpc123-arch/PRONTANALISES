@@ -1,0 +1,84 @@
+name: Deploy — Prontanálises (Hostinger)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  quality-gate:
+    name: Portão de Qualidade e Testes Obrigatórios
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Instalar dependências (npm ci)
+        run: npm ci
+
+      - name: Tipagem e build de produção
+        run: |
+          npm run lint
+          npm audit --omit=dev --audit-level=high
+          npm run build
+
+      - name: Executar testes E2E antes do deploy
+        run: npm test
+
+  deploy-ssh:
+    name: Implantação via SSH na Hostinger (Opcional / Quando Habilitado)
+    needs: quality-gate
+    if: ${{ github.ref == 'refs/heads/main' && vars.HOSTINGER_DEPLOY_METHOD == 'ssh' }}
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 10
+
+    steps:
+      - name: Validar segredos de SSH
+        run: |
+          if [ -z "${{ secrets.HOSTINGER_SSH_HOST }}" ] || [ -z "${{ secrets.HOSTINGER_SSH_USER }}" ] || [ -z "${{ secrets.HOSTINGER_SSH_KEY }}" ] || [ -z "${{ secrets.HOSTINGER_APP_PATH }}" ]; then
+            echo "Segredos HOSTINGER_SSH_HOST, HOSTINGER_SSH_USER, HOSTINGER_SSH_KEY ou HOSTINGER_APP_PATH ausentes."
+            exit 1
+          fi
+
+      - name: Configurar chave SSH efêmera
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "${{ secrets.HOSTINGER_SSH_KEY }}" > ~/.ssh/hostinger_deploy_key
+          chmod 600 ~/.ssh/hostinger_deploy_key
+          ssh-keyscan -p "${{ vars.HOSTINGER_SSH_PORT || '22' }}" "${{ secrets.HOSTINGER_SSH_HOST }}" >> ~/.ssh/known_hosts
+
+      - name: Atualizar código preservando .env, storage/ e banco de dados
+        run: |
+          ssh -i ~/.ssh/hostinger_deploy_key -p "${{ vars.HOSTINGER_SSH_PORT || '22' }}" "${{ secrets.HOSTINGER_SSH_USER }}@${{ secrets.HOSTINGER_SSH_HOST }}" bash -s <<'EOF'
+            set -euo pipefail
+            cd "${{ secrets.HOSTINGER_APP_PATH }}"
+            git fetch origin main
+            git reset --hard origin/main
+            npm ci
+            npm run db:migrate
+            npm run build
+            if command -v pm2 >/dev/null 2>&1; then
+              pm2 reload prontanalises || pm2 restart prontanalises || true
+            fi
+          EOF
+
+      - name: Verificar saúde pós-implantação (/api/health)
+        if: ${{ vars.APP_HEALTHCHECK_URL != '' }}
+        run: |
+          sleep 5
+          curl -fsSL "${{ vars.APP_HEALTHCHECK_URL }}" | grep -q '"status":"ok"'
